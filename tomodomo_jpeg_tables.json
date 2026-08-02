@@ -1,0 +1,569 @@
+[
+  {
+    "path": "inbetween/50_BLINK_FAST_1.avi",
+    "jpeg_bytes": 21584,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "inbetween/51_BLINK_SLOW_1.avi",
+    "jpeg_bytes": 21549,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "inbetween/52_TILT_HEAD_LEFT_1.avi",
+    "jpeg_bytes": 21549,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "inbetween/53_TILT_HEAD_RIGHT_1.avi",
+    "jpeg_bytes": 21549,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "inbetween/54_SMALL_DANCE_1.avi",
+    "jpeg_bytes": 21549,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "inbetween/55_ARM_SWING_1.avi",
+    "jpeg_bytes": 21549,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "inbetween/56_HEAD_SCRATCH_1.avi",
+    "jpeg_bytes": 21549,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "inbetween/57_FORTNITE_DANCE_1.avi",
+    "jpeg_bytes": 21549,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "inbetween/58_SQUAT_1.avi",
+    "jpeg_bytes": 21549,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "inbetween/60_STILL_10_SECONDS_1.avi",
+    "jpeg_bytes": 21549,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "inbetween/61_GUNS_OUT_HD_1.avi",
+    "jpeg_bytes": 22026,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "inbetween/62_DANDRUFF_LEFT_HD_1.avi",
+    "jpeg_bytes": 22048,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "inbetween/63_DANDRUFF_RIGHT_HD_1.avi",
+    "jpeg_bytes": 22048,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "inbetween/64_EAR_SCRATCH_LEFT_HD_1.avi",
+    "jpeg_bytes": 22048,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "inbetween/65_KNUCKLES_HD_1.avi",
+    "jpeg_bytes": 22048,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "inbetween/66_BIRD_PASSING_RIGHT_HD_1.avi",
+    "jpeg_bytes": 22048,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "inbetween/67_BIRD_PASSING_LEFT_HD_1.avi",
+    "jpeg_bytes": 22048,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "inbetween/68_SIT_DOWN_HD_1.avi",
+    "jpeg_bytes": 22272,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "inbetween/70_WAVING_RIGHT_HD_1.avi",
+    "jpeg_bytes": 22048,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "inbetween/71_WAVING_LEFT_HD_1.avi",
+    "jpeg_bytes": 22048,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "inbetween/72_SHAKING_LEG_LEFT_HD_1.avi",
+    "jpeg_bytes": 24102,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "inbetween/74_PISTOL_SQUAT_LEFT_HD_1.avi",
+    "jpeg_bytes": 22048,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "inbetween/75_COIN_TOSS_LEFT_HD_1.avi",
+    "jpeg_bytes": 24102,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "inbetween/76_COIN_TOSS_RIGHT_HD_1.avi",
+    "jpeg_bytes": 24102,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "inbetween/77_CRYING_HD_1.avi",
+    "jpeg_bytes": 22272,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "inbetween/79_JUST_SAD_LEFT_HD_1.avi",
+    "jpeg_bytes": 22048,
+    "dqt_hash": "137084ab464ad952",
+    "dqt_len": 65,
+    "dqt_hex": "000804040404040505050505050606060606060606060606060607070708080807070706060707080808080909090808080809090a0a0a0c0c0b0b0e0e0e111114"
+  },
+  {
+    "path": "intro/INTRO_01.avi",
+    "jpeg_bytes": 1572,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "intro/INTRO_02.avi",
+    "jpeg_bytes": 1572,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "intro/INTRO_03.avi",
+    "jpeg_bytes": 1780,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "intro/INTRO_04.avi",
+    "jpeg_bytes": 1874,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/01_MARCH.avi",
+    "jpeg_bytes": 12995,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/02_MAG.avi",
+    "jpeg_bytes": 12970,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/03_COOLCAR.avi",
+    "jpeg_bytes": 12964,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/04_GAUGE.avi",
+    "jpeg_bytes": 13392,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/05_HELLO.avi",
+    "jpeg_bytes": 12967,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/06_WHEELS.avi",
+    "jpeg_bytes": 12965,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/07_SIM.avi",
+    "jpeg_bytes": 12967,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/08_SAD.avi",
+    "jpeg_bytes": 12967,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/09_TAIKO_DRUM.avi",
+    "jpeg_bytes": 13223,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/10_NARUTO_WATER.avi",
+    "jpeg_bytes": 13220,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/11_SMOKE_GRENADE.avi",
+    "jpeg_bytes": 13237,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/12_DRUNK.avi",
+    "jpeg_bytes": 13240,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/13_FISHING.avi",
+    "jpeg_bytes": 13175,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/14_LOWFI_GIRL.avi",
+    "jpeg_bytes": 13166,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/15_SHINKANSEN.avi",
+    "jpeg_bytes": 13183,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/16_DEPRESSED WALK.avi",
+    "jpeg_bytes": 12641,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/17_BOSOZOKU_BIKE.avi",
+    "jpeg_bytes": 12646,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/18_RONIN.avi",
+    "jpeg_bytes": 12649,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/19_PRAYER.avi",
+    "jpeg_bytes": 12651,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/20_TOMO_MOCHI.avi",
+    "jpeg_bytes": 12642,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/21_NO_POTALA_FUSION.avi",
+    "jpeg_bytes": 12608,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/22_PORCO ROSSO.avi",
+    "jpeg_bytes": 13014,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/23_HOTSPRINGS_FROG.avi",
+    "jpeg_bytes": 13025,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/24B_GIRL_ONSEN.avi",
+    "jpeg_bytes": 13022,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/24_MOUNTAIN_MONKEYS.avi",
+    "jpeg_bytes": 13013,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/25_COOK_THANKS.avi",
+    "jpeg_bytes": 12994,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/26_ICE_SKATING.avi",
+    "jpeg_bytes": 13033,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/27_YAKUSA_GLASS.avi",
+    "jpeg_bytes": 13004,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/28_GOKU_TRAINING.avi",
+    "jpeg_bytes": 12987,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/29_GEISHA.avi",
+    "jpeg_bytes": 12996,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/30_SHOWING_MOCHI.avi",
+    "jpeg_bytes": 13008,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/31_GATCHA_ESCAPE.avi",
+    "jpeg_bytes": 13017,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/32_CAR_STICKER.avi",
+    "jpeg_bytes": 13029,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/33_SUSHI_MASTER.avi",
+    "jpeg_bytes": 13028,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/34_YAKUZA.avi",
+    "jpeg_bytes": 13014,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/35_HAJIME_NO_HIPPO.avi",
+    "jpeg_bytes": 13000,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/36_GIRL_SHY.avi",
+    "jpeg_bytes": 12991,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/37_SCRATCHING.avi",
+    "jpeg_bytes": 13013,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/38_TOMO_PUKE.avi",
+    "jpeg_bytes": 13008,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/39_TOMO_SELF_HURT.avi",
+    "jpeg_bytes": 13139,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/40_TOMO_DEATH_KISS.avi",
+    "jpeg_bytes": 13132,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/41_TOMO_BOO.avi",
+    "jpeg_bytes": 12997,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/42_TOMO_MIDDLE_FINGER.avi",
+    "jpeg_bytes": 13036,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/43_TOMO_MAESTRO.avi",
+    "jpeg_bytes": 13015,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/44_TOMO_AMATEUR_SAMURAI.avi",
+    "jpeg_bytes": 13017,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/45_SUMO.avi",
+    "jpeg_bytes": 13006,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/46_TOMO_SUPER_SENTAI.avi",
+    "jpeg_bytes": 13019,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/47_EQUIP05.avi",
+    "jpeg_bytes": 13022,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/48_RACEFLAG.avi",
+    "jpeg_bytes": 13037,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/49_GRASSFIELD.avi",
+    "jpeg_bytes": 13021,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  },
+  {
+    "path": "video/61_STARTUP.avi",
+    "jpeg_bytes": 1671,
+    "dqt_hash": "8fd112732e3bf2f6",
+    "dqt_len": 65,
+    "dqt_hex": "000808080908090b0b0b0b0b0b0d0c0d0d0d0d0d0d0d0d0d0d0d0e0e0e1111110e0e0e0d0d0e0e10101111121312111111111313141414181817171c1c1d222229"
+  }
+]
